@@ -1,0 +1,81 @@
+/* custom.css - styling tambahan agar rapi dan konsisten */
+
+/* font fallback / body adjustments */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* avatar */
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.08);
+}
+
+/* responsive avatar smaller on mobile */
+@media (max-width: 576px) {
+  .profile-avatar { width: 96px; height: 96px; }
+}
+
+/* highlights */
+.highlight-img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  display: block;
+}
+.highlight-add {
+  width: 64px;
+  height: 64px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#f8fafc;
+  border-radius:50%;
+  font-weight:600;
+  color:#6b7280;
+  border:1px dashed #e5e7eb;
+}
+
+/* rounded highlight container (visual) */
+.highlight-circle {
+  width: 64px;
+  height: 64px;
+  display:block;
+}
+
+/* feed card images: keep square aspect and equal heights */
+.post-img {
+  width:100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display:block;
+  border-radius: 4px;
+}
+
+/* small spacing for feed */
+.feed .card { background: transparent; }
+
+/* adjust button sizing on small screens to prioritize Follow */
+@media (max-width: 576px) {
+  .btn-primary.flex-grow-1 { order: 1 !important; width: 100%; }
+  .btn-outline-secondary.flex-grow-1 { width: 100%; }
+}
+
+/* ensure horizontal scroll hides scrollbar on mobile */
+.highlights {
+  -webkit-overflow-scrolling: touch;
+}
+.highlights::-webkit-scrollbar { display: none; }
+
+.icon-button {
+  background-color: #2c2c2c;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 18px;
+  cursor: pointer;
+}
